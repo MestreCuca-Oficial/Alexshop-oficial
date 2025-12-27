@@ -1,0 +1,478 @@
+body {
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.cabecalho {
+    background: #2169c7;
+    padding: 2px 24px;    
+    min-height: 32px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo_titulo .logo {
+    height: 28px;          
+    width: auto;
+}
+
+.logo_titulo h1 {
+    font-size: 1.1em;       
+    margin: 0;
+}
+
+.logo_titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.perfil button {
+    background: #fff;
+    color: #2169c7;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+body {
+    padding-top: 36px; 
+
+}
+
+.container {
+    max-width: 90%;
+    min-width: 350px;
+    margin: 0 auto;
+    padding: 0 16px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* 🔹 CONTROLA O TAMANHO DO CARROSSEL AQUI */
+.carrossel {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    width: 100%;
+    height: 250px; /* ⬅ DIMINUI AQUI */
+}
+
+/* A imagem */
+.card {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    object-fit: contain; /* 👈 NÃO DEFORMA */
+    background: #f7f9fc;
+}
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.divider {
+    margin: 32px auto;
+    width: 90%;
+    height: 1px;
+    background-color: #e0e0e0;
+    border: none;
+}
+
+
+.placa {
+    max-width: 90%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 20px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #ffffff 0%, #f3f9ff 100%);
+    box-shadow: 0 6px 18px rgba(33,105,199,0.10);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    cursor: default;
+    user-select: none;
+}
+
+.placa:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(33,105,199,0.18);
+    background: linear-gradient(90deg, #ffffff 0%, #e9f3ff 100%);
+    cursor: pointer;
+}
+
+.placa:active {
+    transform: translateY(-2px) scale(0.998);
+}
+
+.placa-text {
+    color: #0b3a71;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.2px;
+
+}
+
+
+
+
+
+
+.inputGroup {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 1em 0 1em 0;
+  max-width: 190px;
+  position: relative;
+}
+
+.inputGroup input {
+  font-size: 100%;
+  padding: 0.8em;
+  outline: none;
+  border: 2px solid rgb(200, 200, 200);
+  background-color: transparent;
+  border-radius: 20px;
+  width: 100%;
+}
+
+.inputGroup label {
+  font-size: 100%;
+  position: absolute;
+  left: 0;
+  padding: 0.8em;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: black;
+}
+
+.inputGroup :is(input:focus, input:valid)~label {
+  transform: translateY(-50%) scale(.9);
+  margin: 0em;
+  margin-left: 1.3em;
+  padding: 0.4em;
+  background-color: white;
+  color:black
+}
+
+.inputGroup :is(input:focus, input:valid) {
+  border-color: rgb(200, 200, 200);
+}
+
+
+.recargas_de_diamantes{
+background: #ffffff;
+
+}
+
+.grelha_produtos{
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 10px; 
+  width: 80%; 
+  margin: 50px auto; 
+width: fit-content;
+
+
+}
+.grelha_produtos button:nth-child(7) {
+  grid-column: 1;
+  grid-row: 2; 
+}
+
+.produto_recarga_diamantes {
+    background: #2169c7;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    cursor: pointer;
+     transition: transform 0.2s, background 0.3s;
+}
+
+.produto_recarga_diamantes:hover {
+    transform: scale(1.05);
+  background: linear-gradient(135deg, #66aebb, #38488e);
+}
+.grelha_assinaturas{
+display: grid;
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 10px; 
+  width: 80%; 
+  margin: 50px auto; 
+width: fit-content;
+}
+.grelha_assinaturas button {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #2169c7, #1b5eb6);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+  text-align: center;
+  }
+
+  .grelha_assinaturas button img {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 3px; 
+  margin-top: 8px;
+  
+}
+.grelha_assinaturas button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #66aebb, #38488e);
+}
+
+
+
+.grelha_assinaturas button:nth-child(4) {
+    grid-column: 1;
+    grid-row: 2; 
+  }
+
+
+  .produtopassedebatalha {
+  display: flex;
+  justify-content: center;  /* centraliza o botão no meio */
+  align-items: center;
+  margin: 30px auto;
+ 
+}
+
+/* botão principal */
+.produto_passedebatalha {
+  display: flex;
+  flex-direction: column;   /* imagem em cima, texto em baixo */
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 140px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff9800, #e65100); /* laranja bonito */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* imagem dentro do botão */
+.imgpassedebatalha {
+  width: 140px;
+  height: 70px;
+  margin-bottom: 8px;
+  object-fit: cover; /* evita distorções */
+}
+
+/* efeito ao passar o dedo/mouse */
+.produto_passedebatalha:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ffa726, #ef6c00);
+}
+
+.carrinho {
+  width: 320px;
+  margin: 15px auto;
+  font-family: Arial, sans-serif;
+}
+
+
+.item-carrinho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+  background: #f0f0f0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.item-carrinho input {
+  width: 50px;
+  text-align: center;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.total {
+  width: 320px;
+  margin: 10px auto;
+  text-align: right;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.limparCarrinho {
+  align-items: center;
+  background-color: #0A66C2;
+  border: 0;
+  border-radius: 100px;
+  box-sizing: border-box;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: -apple-system, system-ui, system-ui, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 20px;
+  max-width: 480px;
+  min-height: 40px;
+  min-width: 0px;
+  overflow: hidden;
+  padding: 0px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+  touch-action: manipulation;
+  transition: background-color 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s, box-shadow 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s, color 0.167s cubic-bezier(0.4, 0, 0.2, 1) 0s;
+  user-select: none;
+  -webkit-user-select: none;
+  vertical-align: middle;
+}
+
+.limparCarrinho:hover,
+.limparCarrinho:focus { 
+  background-color: #16437E;
+  color: #ffffff;
+}
+
+.limparCarrinho:active {
+  background: #09223b;
+  color: rgb(255, 255, 255, .7);
+}
+
+.limparCarrinho:disabled { 
+  cursor: not-allowed;
+  background: rgba(0, 0, 0, .08);
+  color: rgba(0, 0, 0, .3);
+}
+
+.botao_pagamento{
+  border: none;
+  color: #ffffff;
+  background: #0A66C2;
+  border-radius: 20px;
+  margin-top: 20px;
+  width: 150px;
+  height: 40px;
+  font-size: 25px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+
+
+@media (max-width: 750px) {
+    .carrossel .card {
+       
+        height: 250px;
+    }
+
+    .container {
+    max-width: 90%;   
+    min-width: 250px;
+ 
+}
+.carrossel {
+
+   height: 250px;
+   border-radius: 20px;
+}
+
+
+
+.grelha_produtos{
+    grid-template-columns: repeat(4, 1fr); 
+    grid-template-rows: repeat(2, auto);   
+    gap: 8px;
+}
+
+.grelha_produtos button:nth-child(7) {
+        grid-column: 1;
+    grid-row: 2;
+}
+
+
+ .grelha_assinaturas{
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 10px;
+  }
+
+    .grelha_assinaturas button {
+    width: 90px;
+    height: 90px;
+    font-size: 13px;
+  }
+
+  .grelha_assinaturas button img {
+    width: 60px;
+    height: 100px;
+  }
+
+  .grelha_assinaturas button:nth-child(7) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+   .produto_passedebatalha {
+    width: 200px;
+    height: 100px;
+    font-size: 14px;
+  }
+
+  .imgpassedebatalha {
+    width: 90px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 750px) {
+    .carrossel {
+        height: 180px;
+    }
+}
